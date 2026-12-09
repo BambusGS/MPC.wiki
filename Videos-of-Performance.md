@@ -1,7 +1,8 @@
 Welcome to the MPC wiki!
 
-Below are videos of the MPC controller:
-
+Below are animated videos of the MPC controller for the four-tank system:
+> [!NOTE] 
+> P4|P5 denote the Kalman-filter model, while P8|P9|P10 denotes the controller used. All are run on the non-linear SDE backend. 
 https://github.com/user-attachments/assets/c825e137-1d56-49d4-9642-55ff5a6d1767
 
 
